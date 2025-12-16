@@ -2,14 +2,16 @@ import React from "react";
 
 interface pageProps {
 	params: {
-		id: string;
+		slug: string;
 	};
 }
 
-const page = ({ params }: pageProps) => {
+const page = async ({ params }: pageProps) => {
+	const resolved_params = await params;
+	console.log(resolved_params);
 	return (
 		<div className="flex items-center justify-center text-9xl text-white mt-10">
-			{params.id}
+			{resolved_params.slug}
 		</div>
 	);
 };

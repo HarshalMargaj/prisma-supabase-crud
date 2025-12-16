@@ -38,7 +38,7 @@ const Card = ({ model }: CardProps) => {
 	};
 
 	return (
-		<Link href={`/models/${model.id}`}>
+		<Link href={`/models/${model.slug}`}>
 			<div className="text-white flex items-center gap-2 border border-neutral-700 rounded-md p-2 w-[250px] cursor-pointer justify-between bg-neutral-800">
 				<div className="flex items-center gap-2">
 					<div className="border border-neutral-700 p-1 rounded-md shadow-xs text-neutral-400 bg-neutral-400/10 shadow-white/15">
